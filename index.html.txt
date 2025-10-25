@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>I think I’m trapped somewhere I shouldn’t be</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f6f6f6; color:#111; padding:30px; }
+    .post { max-width:720px; margin:0 auto; background:#fff; border:1px solid #ddd; padding:20px; border-radius:6px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+    .meta { color:#888; font-size:14px; margin-bottom:12px; }
+    .title { font-size:20px; font-weight:700; margin-bottom:6px; }
+    .content { line-height:1.6; white-space:pre-wrap; }
+    .edit { margin-top:12px; color:#b22222; font-style:italic; }
+    img.attachment { width:100%; margin-top:12px; border-radius:4px; }
+  </style>
+</head>
+<body>
+  <div class="post">
+    <div class="title">I think I’m trapped somewhere I shouldn’t be – coordinates inside (Wabakimi Park)</div>
+    <div class="meta">r/NoSleep · u/Anonymous333 · 3:33 a.m.</div>
+    <div class="content">
+I don’t know how long I’ve been here. The clocks don’t work. My phone keeps jumping between 3:32 and 3:33 like it’s stuck in a loop and it has no signal. I was driving toward Wabakimi Park when my GPS started spitting out nonsense. The deeper I went, the less sense anything made.
+
+The trees… they’re wrong. Too tall, too symmetrical, like they were planted by someone making a pattern. Every time I blink their branches seem to move—rearranging themselves as if they’re trying to fit a template. The sky never changes; thick clouds that never let the light through. Time doesn’t pass here.
+
+I don’t feel tired. I don’t feel hungry. I can’t explain it. I’ve tried to turn back, but the road keeps resetting—driving in a circle and ending up in the same place. I walked for hours and came back to the same pull-off.
+
+If anyone reads this: the mist is not weather. It’s a boundary. If you see it, stay in your car. I’ll post coordinates if I can get a signal. If this post disappears, it means they found me.
+    </div>
+    <div class="edit">EDIT: The mist is thickening. I see a light inside the trees. I think I can hear something moving. Please—don’t come.</div>
+  </div>
+</body>
+</html>
